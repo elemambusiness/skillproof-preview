@@ -1737,7 +1737,7 @@ if (typeof document !== "undefined" && document.getElementById) {
       ["Written Assessment", "Six questions, six competencies"],
       ["Practical Task", "Build the booking API on your computer"],
       ["ZIP Submission", "Attach the project, verified by SHA-256"],
-      ["Final Review", "Owner reads answers and downloads the ZIP"]
+      ["Final Review", "A human reviewer reads your answers and ZIP"]
     ];
     return '<div class="journey" aria-label="Assessment journey">' + steps.map(function (s, i) {
       return '<div class="journey-step"><span class="journey-num">' + (i + 1) + '</span><b>' + esc(s[0]) + "</b><span>" + esc(s[1]) + "</span></div>";
@@ -1829,6 +1829,15 @@ if (typeof document !== "undefined" && document.getElementById) {
       "<h1>SkillProof assessment, in one file.</h1>" +
       '<p class="lead">Test the proposed candidate assessment journey and the platform\u2019s assessment workflow, entirely in your browser. Part 1: six written technical questions. Part 2: a practical backend task with a ZIP file submission. No server, no Node.js, no installation.</p>' +
       '<p><span class="badge info">Preview</span> <span class="badge violet">Sample data</span> <span class="badge violet">Runs in your browser</span></p>' +
+      '<section class="card" aria-labelledby="before-start" style="margin:14px 0 4px"><h2 id="before-start" style="margin-top:0">Before you start</h2>' +
+      '<ul class="small" style="margin:0 0 10px;padding-left:18px;line-height:1.55">' +
+      '<li><strong>What this walks through:</strong> six written questions, then a practical backend task submitted as a ZIP file.</li>' +
+      '<li><strong>Competencies and levels:</strong> the framework covers six competencies (architecture, multi-tenant isolation, concurrency, database integrity, security, reliability and debugging) across four levels, Level 1 to Level 4. This preview uses six sample questions, one per competency.</li>' +
+      '<li><strong>AI tools:</strong> allowed. You must disclose which tool you used and for what before you submit.</li>' +
+      '<li><strong>Grading:</strong> done by a human reviewer, not automatically.</li>' +
+      '<li><strong>Grade bands:</strong> below 60 is a fail. 60 to 74 is Pass. 75 to 89 is Merit. 90 and above is Distinction.</li>' +
+      '<li><strong>At the end:</strong> your attempt is submitted and locked, with a confirmation screen showing the submission time. In a real assessment, a reviewer then grades your work and you receive a grade band. This preview does not grade or issue anything.</li>' +
+      '</ul></section>' +
       '<div class="btn-row"><button type="button" class="btn" data-go="candidate">Start candidate preview</button></div>' +
       "</div>" + render3DCore() + "</div></section>" +
       '<div class="container">' + messageHtml() + journeyHtml() + storageStatusHtml() +
